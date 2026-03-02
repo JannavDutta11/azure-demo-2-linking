@@ -16,4 +16,5 @@ data "tfe_outputs" "ws1" {
  
 output "received_pet_name" {
   value = data.tfe_outputs.ws1.values.pet_name
+sensitive = true
 }
